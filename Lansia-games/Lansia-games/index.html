@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sehari Jadi Lansia — Empati dalam Permainan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     PAGE 01 — LANDING PAGE
+══════════════════════════════════════════ -->
+<section id="page-landing" class="page active">
+  <div class="landing-bg">
+    <div class="leaf leaf1"></div>
+    <div class="leaf leaf2"></div>
+    <div class="leaf leaf3"></div>
+  </div>
+  <div class="landing-content">
+    <div class="landing-characters">
+      <!-- Karakter mini di landing -->
+      <svg class="char-mini" viewBox="0 0 80 120" width="80">
+        <!-- Pak Soekarno - duduk dengan tongkat -->
+        <circle cx="40" cy="22" r="18" fill="#8DA432"/>
+        <ellipse cx="40" cy="22" rx="10" ry="10" fill="#EDE383"/>
+        <circle cx="40" cy="22" r="10" fill="#f5c99b"/>
+        <circle cx="37" cy="20" r="1.5" fill="#351903"/>
+        <circle cx="43" cy="20" r="1.5" fill="#351903"/>
+        <path d="M37 25 Q40 27 43 25" stroke="#925E06" stroke-width="1.2" fill="none"/>
+        <rect x="26" y="38" width="28" height="30" rx="8" fill="#365004"/>
+        <rect x="30" y="68" width="8" height="22" rx="4" fill="#f5c99b"/>
+        <rect x="42" y="68" width="8" height="22" rx="4" fill="#f5c99b"/>
+        <line x1="22" y1="52" x2="22" y2="90" stroke="#925E06" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="40" cy="13" rx="12" ry="8" fill="#351903"/>
+      </svg>
+      <svg class="char-mini" viewBox="0 0 80 120" width="80">
+        <!-- Bu Lastri - berdiri dengan selendang -->
+        <circle cx="40" cy="22" r="10" fill="#f5c99b"/>
+        <circle cx="37" cy="20" r="1.5" fill="#351903"/>
+        <circle cx="43" cy="20" r="1.5" fill="#351903"/>
+        <path d="M37 25 Q40 28 43 25" stroke="#925E06" stroke-width="1.2" fill="none"/>
+        <ellipse cx="40" cy="13" rx="13" ry="9" fill="#8DA432"/>
+        <rect x="27" y="38" width="26" height="28" rx="7" fill="#8DA432"/>
+        <path d="M20 42 Q35 50 55 42" stroke="#EDE383" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <rect x="31" y="66" width="7" height="20" rx="3.5" fill="#f5c99b"/>
+        <rect x="42" y="66" width="7" height="20" rx="3.5" fill="#f5c99b"/>
+      </svg>
+      <svg class="char-mini" viewBox="0 0 80 120" width="80">
+        <!-- Pak Broto - gemuk dengan kacamata -->
+        <circle cx="40" cy="24" r="13" fill="#f5c99b"/>
+        <circle cx="36" cy="22" r="1.8" fill="#351903"/>
+        <circle cx="44" cy="22" r="1.8" fill="#351903"/>
+        <line x1="34" y1="20" x2="38" y2="20" stroke="#365004" stroke-width="1.5"/>
+        <line x1="42" y1="20" x2="46" y2="20" stroke="#365004" stroke-width="1.5"/>
+        <circle cx="36" cy="22" r="4" fill="none" stroke="#365004" stroke-width="1.5"/>
+        <circle cx="44" cy="22" r="4" fill="none" stroke="#365004" stroke-width="1.5"/>
+        <path d="M37 28 Q40 30 43 28" stroke="#925E06" stroke-width="1.2" fill="none"/>
+        <ellipse cx="40" cy="50" rx="17" ry="22" fill="#925E06"/>
+        <rect x="33" y="72" width="8" height="18" rx="4" fill="#f5c99b"/>
+        <rect x="41" y="72" width="8" height="18" rx="4" fill="#f5c99b"/>
+        <ellipse cx="40" cy="12" rx="14" ry="7" fill="#351903"/>
+      </svg>
+      <svg class="char-mini" viewBox="0 0 80 120" width="80">
+        <!-- Mbah Sari - kecil dengan punggung bungkuk -->
+        <circle cx="40" cy="25" r="10" fill="#f5c99b"/>
+        <circle cx="37" cy="23" r="1.5" fill="#351903"/>
+        <circle cx="43" cy="23" r="1.5" fill="#351903"/>
+        <path d="M37 28 Q40 30 43 28" stroke="#925E06" stroke-width="1.2" fill="none"/>
+        <ellipse cx="40" cy="13" rx="11" ry="8" fill="#8DA432"/>
+        <path d="M28 42 Q32 60 30 78" stroke="#EDE383" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <line x1="22" y1="60" x2="22" y2="90" stroke="#925E06" stroke-width="3" stroke-linecap="round"/>
+        <line x1="40" y1="60" x2="38" y2="90" stroke="#f5c99b" stroke-width="6" stroke-linecap="round"/>
+        <line x1="30" y1="60" x2="30" y2="90" stroke="#f5c99b" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="landing-text">
+      <p class="landing-tagline">Sebuah permainan empati</p>
+      <h1 class="landing-title">Sehari<br/>Jadi<br/><span>Lansia</span></h1>
+      <p class="landing-desc">Bagaimana rasanya jika gerakmu melambat, penglihatanmu kabur, dan dunia terasa terlalu cepat? Masuki kehidupan mereka — dan rasakan sendiri.</p>
+      <button class="btn-main" onclick="goTo('page-howtoplay')">Mulai Bermain ▶</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PAGE 02 — HOW TO PLAY
+══════════════════════════════════════════ -->
+<section id="page-howtoplay" class="page">
+  <div class="page-header">
+    <h2>Cara Bermain</h2>
+    <p>Ikuti langkah berikut untuk memulai petualanganmu</p>
+  </div>
+  <div class="howto-grid">
+    <div class="howto-card">
+      <div class="howto-icon">👴</div>
+      <h3>1. Pilih Karakter</h3>
+      <p>Pilih salah satu dari empat lansia dengan latar belakang dan kondisi fisik berbeda-beda.</p>
+    </div>
+    <div class="howto-card">
+      <div class="howto-icon">🎭</div>
+      <h3>2. Jalani Skenario</h3>
+      <p>Hadapi empat situasi nyata yang sering dialami lansia setiap harinya.</p>
+    </div>
+    <div class="howto-card">
+      <div class="howto-icon">💬</div>
+      <h3>3. Buat Pilihan</h3>
+      <p>Setiap keputusan membentuk perjalananmu dan menunjukkan dampak pilihan tersebut.</p>
+    </div>
+    <div class="howto-card">
+      <div class="howto-icon">💡</div>
+      <h3>4. Refleksikan</h3>
+      <p>Di akhir, kamu mendapatkan pesan dan skor empatimu sebagai pengingat.</p>
+    </div>
+  </div>
+  <div class="nav-row">
+    <button class="btn-secondary" onclick="goTo('page-landing')">← Kembali</button>
+    <button class="btn-main" onclick="goTo('page-intro')">Lanjut →</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PAGE 03 — INTRODUCTION / PILIH KARAKTER
+══════════════════════════════════════════ -->
+<section id="page-intro" class="page">
+  <div class="page-header">
+    <h2>Kenali Mereka</h2>
+    <p>Pilih satu karakter untuk menemanimu hari ini</p>
+  </div>
+  <div class="char-grid" id="char-grid">
+    <!-- Karakter 1 -->
+    <div class="char-card" onclick="selectChar(0)">
+      <div class="char-svg-wrap" id="char-svg-0">
+        <svg viewBox="0 0 120 180" width="120" height="180">
+          <!-- Pak Soekarno -->
+          <!-- Tubuh -->
+          <rect x="38" y="80" width="44" height="52" rx="14" fill="#365004"/>
+          <!-- Kepala -->
+          <circle cx="60" cy="52" r="28" fill="#f5c99b"/>
+          <!-- Rambut / peci -->
+          <ellipse cx="60" cy="30" rx="20" ry="13" fill="#351903"/>
+          <!-- Mata -->
+          <circle cx="52" cy="50" r="3" fill="#351903"/>
+          <circle cx="68" cy="50" r="3" fill="#351903"/>
+          <!-- Keriput dahi -->
+          <path d="M48 42 Q52 40 56 42" stroke="#c9956b" stroke-width="1" fill="none"/>
+          <path d="M64 42 Q68 40 72 42" stroke="#c9956b" stroke-width="1" fill="none"/>
+          <!-- Hidung -->
+          <ellipse cx="60" cy="58" rx="4" ry="3" fill="#e8a97a"/>
+          <!-- Senyum -->
+          <path d="M53 65 Q60 71 67 65" stroke="#925E06" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- Kumis putih -->
+          <path d="M53 62 Q57 64 60 62" stroke="white" stroke-width="1.5" fill="none"/>
+          <path d="M60 62 Q63 64 67 62" stroke="white" stroke-width="1.5" fill="none"/>
+          <!-- Kaki -->
+          <rect x="44" y="130" width="13" height="28" rx="6" fill="#f5c99b"/>
+          <rect x="63" y="130" width="13" height="28" rx="6" fill="#f5c99b"/>
+          <!-- Sepatu -->
+          <ellipse cx="50" cy="158" rx="9" ry="5" fill="#351903"/>
+          <ellipse cx="69" cy="158" rx="9" ry="5" fill="#351903"/>
+          <!-- Tongkat -->
+          <line x1="28" y1="80" x2="28" y2="162" stroke="#925E06" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="28" cy="78" rx="5" ry="4" fill="#925E06"/>
+          <!-- Tangan -->
+          <ellipse cx="38" cy="105" rx="7" ry="5" fill="#f5c99b"/>
+          <ellipse cx="82" cy="105" rx="7" ry="5" fill="#f5c99b"/>
+        </svg>
+      </div>
+      <div class="char-info">
+        <h3>Pak Soekarno</h3>
+        <span class="char-age">78 tahun</span>
+        <p>Pensiunan guru SD yang masih penuh semangat, namun lututnya mulai bermasalah dan pendengarannya berkurang.</p>
+        <div class="char-tags">
+          <span class="tag">🦻 Kurang Dengar</span>
+          <span class="tag">🦶 Nyeri Lutut</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Karakter 2 -->
+    <div class="char-card" onclick="selectChar(1)">
+      <div class="char-svg-wrap" id="char-svg-1">
+        <svg viewBox="0 0 120 180" width="120" height="180">
+          <!-- Bu Lastri -->
+          <rect x="34" y="80" width="52" height="55" rx="14" fill="#8DA432"/>
+          <!-- Jarik / kain batik -->
+          <rect x="34" y="110" width="52" height="25" rx="6" fill="#365004" opacity="0.5"/>
+          <!-- Kepala -->
+          <circle cx="60" cy="50" r="27" fill="#c9956b"/>
+          <!-- Rambut cepol -->
+          <ellipse cx="60" cy="28" rx="18" ry="14" fill="#351903"/>
+          <ellipse cx="60" cy="22" rx="8" ry="6" fill="#351903"/>
+          <!-- Mata -->
+          <circle cx="52" cy="48" r="2.8" fill="#351903"/>
+          <circle cx="68" cy="48" r="2.8" fill="#351903"/>
+          <!-- Keriput -->
+          <path d="M48 55 Q52 57 56 55" stroke="#a07040" stroke-width="1" fill="none"/>
+          <path d="M64 55 Q68 57 72 55" stroke="#a07040" stroke-width="1" fill="none"/>
+          <!-- Hidung -->
+          <ellipse cx="60" cy="56" rx="4" ry="3" fill="#b07840"/>
+          <!-- Senyum lembut -->
+          <path d="M53 63 Q60 69 67 63" stroke="#925E06" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- Selendang -->
+          <path d="M22 85 Q45 70 78 85 Q90 90 95 100" stroke="#EDE383" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <!-- Kaki + rok -->
+          <rect x="44" y="133" width="12" height="26" rx="6" fill="#c9956b"/>
+          <rect x="64" y="133" width="12" height="26" rx="6" fill="#c9956b"/>
+          <!-- Sandal -->
+          <ellipse cx="50" cy="159" rx="8" ry="4" fill="#925E06"/>
+          <ellipse cx="70" cy="159" rx="8" ry="4" fill="#925E06"/>
+          <!-- Tangan -->
+          <ellipse cx="34" cy="108" rx="7" ry="5" fill="#c9956b"/>
+          <ellipse cx="86" cy="108" rx="7" ry="5" fill="#c9956b"/>
+        </svg>
+      </div>
+      <div class="char-info">
+        <h3>Bu Lastri</h3>
+        <span class="char-age">72 tahun</span>
+        <p>Nenek berkebun yang ramah dan bijak. Pandangannya mulai kabur dan sering pusing saat bergerak terlalu cepat.</p>
+        <div class="char-tags">
+          <span class="tag">👁️ Mata Kabur</span>
+          <span class="tag">💊 Hipertensi</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Karakter 3 -->
+    <div class="char-card" onclick="selectChar(2)">
+      <div class="char-svg-wrap" id="char-svg-2">
+        <svg viewBox="0 0 120 180" width="120" height="180">
+          <!-- Pak Broto -->
+          <!-- Tubuh besar -->
+          <ellipse cx="60" cy="108" rx="30" ry="34" fill="#925E06"/>
+          <!-- Kepala bulat -->
+          <circle cx="60" cy="54" r="30" fill="#e8b07a"/>
+          <!-- Rambut tipis di sisi -->
+          <path d="M32 50 Q35 35 42 32" stroke="#8c7000" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M88 50 Q85 35 78 32" stroke="#8c7000" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <!-- Kacamata -->
+          <circle cx="51" cy="52" r="8" fill="none" stroke="#365004" stroke-width="2.5"/>
+          <circle cx="69" cy="52" r="8" fill="none" stroke="#365004" stroke-width="2.5"/>
+          <line x1="59" y1="52" x2="61" y2="52" stroke="#365004" stroke-width="2.5"/>
+          <line x1="30" y1="52" x2="43" y2="52" stroke="#365004" stroke-width="2.5"/>
+          <line x1="77" y1="52" x2="90" y2="52" stroke="#365004" stroke-width="2.5"/>
+          <!-- Mata dalam kacamata -->
+          <circle cx="51" cy="52" r="2.5" fill="#351903"/>
+          <circle cx="69" cy="52" r="2.5" fill="#351903"/>
+          <!-- Hidung besar -->
+          <ellipse cx="60" cy="62" rx="5" ry="4" fill="#c9956b"/>
+          <!-- Kumis tebal -->
+          <path d="M49 68 Q55 71 60 69 Q65 71 71 68" stroke="#351903" stroke-width="2.5" fill="none"/>
+          <!-- Kaki pendek -->
+          <rect x="43" y="138" width="13" height="22" rx="6" fill="#e8b07a"/>
+          <rect x="64" y="138" width="13" height="22" rx="6" fill="#e8b07a"/>
+          <!-- Sepatu -->
+          <ellipse cx="49" cy="160" rx="10" ry="5" fill="#351903"/>
+          <ellipse cx="70" cy="160" rx="10" ry="5" fill="#351903"/>
+          <!-- Tangan -->
+          <ellipse cx="30" cy="112" rx="8" ry="6" fill="#e8b07a"/>
+          <ellipse cx="90" cy="112" rx="8" ry="6" fill="#e8b07a"/>
+        </svg>
+      </div>
+      <div class="char-info">
+        <h3>Pak Broto</h3>
+        <span class="char-age">75 tahun</span>
+        <p>Mantan pegawai negeri yang suka bercerita. Jantungnya lemah sehingga tidak boleh terlalu capek atau emosi.</p>
+        <div class="char-tags">
+          <span class="tag">❤️ Jantung Lemah</span>
+          <span class="tag">😴 Mudah Lelah</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Karakter 4 -->
+    <div class="char-card" onclick="selectChar(3)">
+      <div class="char-svg-wrap" id="char-svg-3">
+        <svg viewBox="0 0 120 180" width="120" height="180">
+          <!-- Mbah Sari -->
+          <!-- Postur bungkuk -->
+          <path d="M55 82 Q42 95 40 115 Q40 130 44 142" stroke="#EDE383" stroke-width="30" stroke-linecap="round" fill="none"/>
+          <!-- Kepala kecil -->
+          <circle cx="62" cy="52" r="22" fill="#d4a070"/>
+          <!-- Rambut putih cepol -->
+          <ellipse cx="62" cy="35" rx="16" ry="12" fill="#f0ece0"/>
+          <ellipse cx="62" cy="30" rx="7" ry="5" fill="#e8e4d8"/>
+          <!-- Mata -->
+          <circle cx="55" cy="51" r="2.5" fill="#351903"/>
+          <circle cx="69" cy="51" r="2.5" fill="#351903"/>
+          <!-- Keriput banyak -->
+          <path d="M51 44 Q55 42 59 44" stroke="#b08050" stroke-width="1" fill="none"/>
+          <path d="M65 44 Q69 42 73 44" stroke="#b08050" stroke-width="1" fill="none"/>
+          <path d="M50 57 Q53 59 56 57" stroke="#b08050" stroke-width="1" fill="none"/>
+          <path d="M64 57 Q67 59 70 57" stroke="#b08050" stroke-width="1" fill="none"/>
+          <!-- Hidung kecil -->
+          <ellipse cx="62" cy="58" rx="3" ry="2.5" fill="#b08050"/>
+          <!-- Bibir tipis -->
+          <path d="M56 65 Q62 68 68 65" stroke="#925E06" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <!-- Tongkat -->
+          <line x1="22" y1="88" x2="22" y2="165" stroke="#925E06" stroke-width="3.5" stroke-linecap="round"/>
+          <ellipse cx="22" cy="86" rx="4" ry="3.5" fill="#925E06"/>
+          <!-- Tangan memegang tongkat -->
+          <ellipse cx="38" cy="112" rx="7" ry="5" fill="#d4a070"/>
+          <!-- Kaki kecil -->
+          <rect x="38" y="142" width="10" height="20" rx="5" fill="#d4a070"/>
+          <rect x="52" y="142" width="10" height="20" rx="5" fill="#d4a070"/>
+          <!-- Sandal -->
+          <ellipse cx="43" cy="162" rx="7" ry="4" fill="#925E06"/>
+          <ellipse cx="57" cy="162" rx="7" ry="4" fill="#925E06"/>
+        </svg>
+      </div>
+      <div class="char-info">
+        <h3>Mbah Sari</h3>
+        <span class="char-age">84 tahun</span>
+        <p>Nenek tua yang masih mandiri dan tegar. Punggungnya bungkuk dan tangannya sering gemetar karena Parkinson ringan.</p>
+        <div class="char-tags">
+          <span class="tag">🤲 Gemetar</span>
+          <span class="tag">🧠 Parkinson</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="nav-row">
+    <button class="btn-secondary" onclick="goTo('page-howtoplay')">← Kembali</button>
+    <button class="btn-main btn-start-inactive" id="btn-start-game" onclick="startGame()">Mulai Bermain →</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PAGE 04 — MAIN GAME
+══════════════════════════════════════════ -->
+<section id="page-game" class="page">
+  <div class="game-header">
+    <div class="game-char-info">
+      <div id="game-char-avatar" class="game-avatar"></div>
+      <div>
+        <span id="game-char-name" class="game-char-name"></span>
+        <div class="scenario-progress">
+          <span id="scenario-label">Skenario 1 dari 4</span>
+          <div class="progress-dots" id="progress-dots"></div>
+        </div>
+      </div>
+    </div>
+    <div class="empathy-meter">
+      <span>Empati</span>
+      <div class="meter-bar"><div class="meter-fill" id="empathy-fill"></div></div>
+      <span id="empathy-score">0</span>
+    </div>
+  </div>
+
+  <div class="game-scene">
+    <div class="scene-bg" id="scene-bg"></div>
+    <div class="scene-char" id="scene-char"></div>
+    <div class="scene-effect" id="scene-effect"></div>
+  </div>
+
+  <div class="dialog-box">
+    <div class="dialog-character" id="dialog-char-name"></div>
+    <p id="dialog-text" class="dialog-text"></p>
+  </div>
+
+  <div class="choices-area" id="choices-area"></div>
+  <div class="consequence-box hidden" id="consequence-box">
+    <p id="consequence-text"></p>
+    <button class="btn-main" id="next-scenario-btn" onclick="nextScenario()">Lanjut →</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PAGE 05 — REFLECTION
+══════════════════════════════════════════ -->
+<section id="page-reflection" class="page">
+  <div class="reflection-wrap">
+    <div class="reflection-char" id="reflection-char"></div>
+    <div class="reflection-content">
+      <h2>Perjalananmu Selesai</h2>
+      <p id="reflection-name-text"></p>
+      <div class="empathy-result">
+        <div class="empathy-circle" id="empathy-circle">
+          <span id="final-score">0</span>
+          <small>Poin Empati</small>
+        </div>
+      </div>
+      <div class="reflection-message" id="reflection-message"></div>
+      <div class="reflection-facts">
+        <h3>Tahukah kamu?</h3>
+        <div class="facts-grid" id="facts-grid"></div>
+      </div>
+    </div>
+  </div>
+  <div class="nav-row">
+    <button class="btn-main" onclick="goTo('page-cta')">Lanjut →</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PAGE 06 — CALL TO ACTION
+══════════════════════════════════════════ -->
+<section id="page-cta" class="page">
+  <div class="cta-wrap">
+    <h2 class="cta-title">Sekarang Giliranmu</h2>
+    <p class="cta-subtitle">Kamu baru merasakan sepotong kecil dari kehidupan lansia. Bayangkan mereka menjalaninya setiap hari.</p>
+    <div class="cta-actions">
+      <div class="cta-card">
+        <div class="cta-icon">🤝</div>
+        <h3>Tawarkan Bantuan</h3>
+        <p>Tawarkanlah bantuanmu kepada lansia di sekitarmu — antar belanja, bantu naik angkot, atau sekadar menemani.</p>
+      </div>
+      <div class="cta-card">
+        <div class="cta-icon">📞</div>
+        <h3>Hubungi Mereka</h3>
+        <p>Telepon atau kunjungi kakek-nenek, orang tua, atau tetangga lansia secara rutin. Kehadiran kita sangat berarti.</p>
+      </div>
+      <div class="cta-card">
+        <div class="cta-icon">🗣️</div>
+        <h3>Sebarkan Cerita</h3>
+        <p>Bagikan pengalaman bermainmu dan ajak temanmu untuk merasakan hal yang sama.</p>
+        <button class="btn-share" onclick="shareGame()">Bagikan Permainan</button>
+      </div>
+    </div>
+    <button class="btn-secondary" onclick="goTo('page-closing')">Lihat Penutup →</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PAGE 07 — CLOSING
+══════════════════════════════════════════ -->
+<section id="page-closing" class="page">
+  <div class="closing-bg">
+    <div class="closing-leaf closing-leaf1"></div>
+    <div class="closing-leaf closing-leaf2"></div>
+  </div>
+  <div class="closing-content">
+    <div class="closing-chars">
+      <!-- Semua karakter berdiri bersama -->
+      <svg viewBox="0 0 500 220" width="500" class="closing-svg">
+        <!-- Pak Soekarno -->
+        <g transform="translate(30,20)">
+          <circle cx="50" cy="40" r="22" fill="#f5c99b"/>
+          <ellipse cx="50" cy="23" rx="16" ry="10" fill="#351903"/>
+          <circle cx="44" cy="38" r="2.5" fill="#351903"/>
+          <circle cx="56" cy="38" r="2.5" fill="#351903"/>
+          <path d="M44 48 Q50 53 56 48" stroke="#925E06" stroke-width="1.5" fill="none"/>
+          <rect x="32" y="68" width="36" height="40" rx="10" fill="#365004"/>
+          <rect x="38" y="106" width="10" height="22" rx="5" fill="#f5c99b"/>
+          <rect x="52" y="106" width="10" height="22" rx="5" fill="#f5c99b"/>
+          <line x1="22" y1="68" x2="22" y2="128" stroke="#925E06" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="38" cy="85" rx="6" ry="4" fill="#f5c99b"/>
+          <ellipse cx="68" cy="85" rx="6" ry="4" fill="#f5c99b"/>
+        </g>
+        <!-- Bu Lastri -->
+        <g transform="translate(120,10)">
+          <circle cx="50" cy="38" r="22" fill="#c9956b"/>
+          <ellipse cx="50" cy="22" rx="16" ry="12" fill="#351903"/>
+          <ellipse cx="50" cy="16" rx="7" ry="5" fill="#351903"/>
+          <circle cx="44" cy="36" r="2.5" fill="#351903"/>
+          <circle cx="56" cy="36" r="2.5" fill="#351903"/>
+          <path d="M44 46 Q50 51 56 46" stroke="#925E06" stroke-width="1.5" fill="none"/>
+          <rect x="30" y="66" width="40" height="44" rx="10" fill="#8DA432"/>
+          <path d="M18 70 Q40 60 62 70 Q72 74 76 82" stroke="#EDE383" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <rect x="38" y="108" width="10" height="20" rx="5" fill="#c9956b"/>
+          <rect x="52" y="108" width="10" height="20" rx="5" fill="#c9956b"/>
+          <ellipse cx="30" cy="85" rx="6" ry="4" fill="#c9956b"/>
+          <ellipse cx="70" cy="85" rx="6" ry="4" fill="#c9956b"/>
+        </g>
+        <!-- Pak Broto -->
+        <g transform="translate(240,5)">
+          <ellipse cx="50" cy="98" rx="28" ry="32" fill="#925E06"/>
+          <circle cx="50" cy="40" r="26" fill="#e8b07a"/>
+          <path d="M26 38 Q28 24 36 22" stroke="#8c7000" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M74 38 Q72 24 64 22" stroke="#8c7000" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="42" cy="40" r="7" fill="none" stroke="#365004" stroke-width="2"/>
+          <circle cx="58" cy="40" r="7" fill="none" stroke="#365004" stroke-width="2"/>
+          <line x1="49" y1="40" x2="51" y2="40" stroke="#365004" stroke-width="2"/>
+          <line x1="22" y1="40" x2="35" y2="40" stroke="#365004" stroke-width="2"/>
+          <line x1="65" y1="40" x2="78" y2="40" stroke="#365004" stroke-width="2"/>
+          <circle cx="42" cy="40" r="2" fill="#351903"/>
+          <circle cx="58" cy="40" r="2" fill="#351903"/>
+          <ellipse cx="50" cy="50" rx="4" ry="3" fill="#c9956b"/>
+          <path d="M40 56 Q46 59 50 57 Q54 59 60 56" stroke="#351903" stroke-width="2" fill="none"/>
+          <rect x="36" y="128" width="12" height="20" rx="5" fill="#e8b07a"/>
+          <rect x="52" y="128" width="12" height="20" rx="5" fill="#e8b07a"/>
+          <ellipse cx="24" cy="100" rx="7" ry="5" fill="#e8b07a"/>
+          <ellipse cx="76" cy="100" rx="7" ry="5" fill="#e8b07a"/>
+        </g>
+        <!-- Mbah Sari -->
+        <g transform="translate(360,25)">
+          <path d="M50 72 Q38 85 36 105 Q36 118 40 130" stroke="#EDE383" stroke-width="26" stroke-linecap="round" fill="none"/>
+          <circle cx="56" cy="42" r="20" fill="#d4a070"/>
+          <ellipse cx="56" cy="27" rx="14" ry="11" fill="#f0ece0"/>
+          <ellipse cx="56" cy="22" rx="6" ry="5" fill="#e8e4d8"/>
+          <circle cx="50" cy="41" r="2" fill="#351903"/>
+          <circle cx="62" cy="41" r="2" fill="#351903"/>
+          <path d="M49 52 Q56 56 63 52" stroke="#925E06" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <line x1="18" y1="75" x2="18" y2="148" stroke="#925E06" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="34" cy="102" rx="6" ry="4" fill="#d4a070"/>
+          <rect x="34" y="130" width="10" height="18" rx="5" fill="#d4a070"/>
+          <rect x="48" y="130" width="10" height="18" rx="5" fill="#d4a070"/>
+        </g>
+        <!-- Tangan melambai / gesture -->
+        <!-- Hati di tengah -->
+        <text x="230" y="210" font-size="28" text-anchor="middle">❤️</text>
+        <text x="190" y="210" font-size="20" text-anchor="middle">🌿</text>
+        <text x="270" y="210" font-size="20" text-anchor="middle">🌿</text>
+      </svg>
+    </div>
+    <div class="closing-text">
+      <h1>Terima Kasih Sudah<br/>Merasakan Bersama</h1>
+      <p>"Menghormati lansia bukan hanya tentang sopan santun — ini tentang mengakui bahwa merekalah yang dulu berjalan di jalan yang sama dengan kita."</p>
+      <div class="closing-credits">
+        <p>Dibuat dengan ❤️ untuk meningkatkan empati generasi muda</p>
+        <p class="credits-small">© 2024 Sehari Jadi Lansia</p>
+      </div>
+      <button class="btn-main" onclick="restartGame()">Main Lagi 🔄</button>
+    </div>
+  </div>
+</section>
+
+<script src="game.js"></script>
+</body>
+</html>
